@@ -1,0 +1,88 @@
+.flower-container {
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    overflow: hidden;
+
+    z-index: -1;
+}
+
+.flower {
+    position: absolute;
+
+    top: -50px;
+
+    animation: flowerFall linear infinite;
+}
+
+@keyframes flowerFall {
+    from {
+        transform:
+            translateY(-50px) rotate(0deg);
+    }
+
+    to {
+        transform:
+            translateY(120vh) rotate(360deg);
+    }
+}
+
+.hearts-container {
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    overflow: hidden;
+}
+
+.heart {
+    position: absolute;
+
+    bottom: -50px;
+
+    animation:
+        heartFloat 4s linear forwards;
+}
+
+@keyframes heartFloat {
+    from {
+        transform:
+            translateY(0);
+
+        opacity: 1;
+    }
+
+    to {
+        transform:
+            translateY(-100vh);
+
+        opacity: 0;
+    }
+}
+
+.fireworks {
+    font-size: 4rem;
+
+    animation:
+        pulse 1.5s infinite;
+}
+
+.confetti {
+    font-size: 2rem;
+
+    margin-top: 25px;
+
+    animation:
+        pulse 2s infinite;
+}
+
+@keyframes pulse {
+    50% {
+        transform: scale(1.15);
+    }
+}

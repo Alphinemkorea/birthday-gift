@@ -1,0 +1,356 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background:
+        radial-gradient(circle at top,
+            #2b0018,
+            #050505 40%);
+
+    color: white;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    min-height: 100vh;
+
+    overflow-x: hidden;
+}
+
+.app {
+    width: 90%;
+    max-width: 1300px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: var(--hot-pink);
+
+    text-shadow:
+        0 0 20px var(--hot-pink);
+}
+
+.subtitle {
+    margin-top: 10px;
+    opacity: .8;
+}
+
+.countdown-container {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.timer-grid {
+    margin-top: 20px;
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.timer-box {
+    width: 130px;
+
+    background: var(--glass);
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid var(--glass-border);
+
+    border-radius: var(--radius);
+
+    padding: 20px;
+}
+
+.timer-box span {
+    display: block;
+
+    font-size: 2rem;
+
+    color: var(--hot-pink);
+
+    font-weight: bold;
+}
+
+.progress-box {
+    width: fit-content;
+
+    margin: 30px auto;
+
+    padding: 15px 30px;
+
+    background: var(--glass);
+
+    backdrop-filter: blur(15px);
+
+    border-radius: var(--radius);
+}
+
+.days-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(140px, 1fr));
+
+    gap: 15px;
+
+    margin-top: 40px;
+}
+
+.day-btn {
+    border: none;
+
+    padding: 18px;
+
+    border-radius: 15px;
+
+    cursor: pointer;
+
+    background: var(--hot-pink);
+
+    color: white;
+
+    font-weight: bold;
+
+    transition: var(--transition);
+}
+
+.day-btn:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 0 20px var(--shadow-pink);
+}
+
+.day-btn:disabled {
+    background: #555;
+    cursor: not-allowed;
+}
+
+.modal-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    background:
+        rgba(0, 0, 0, .7);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 999;
+}
+
+.modal {
+    width: 90%;
+    max-width: 450px;
+
+    background: rgba(20, 20, 20, .95);
+
+    border-radius: 25px;
+
+    padding: 30px;
+
+    text-align: center;
+}
+
+.modal input {
+    width: 100%;
+
+    margin-top: 15px;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    border: none;
+
+    outline: none;
+}
+
+.modal button {
+    width: 100%;
+
+    margin-top: 15px;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: var(--hot-pink);
+
+    color: white;
+
+    cursor: pointer;
+}
+
+.error {
+    color: #ff5c5c;
+    margin-top: 10px;
+}
+
+.gift-card {
+    margin-top: 40px;
+
+    background: var(--glass);
+
+    backdrop-filter: blur(20px);
+
+    border:
+        1px solid var(--glass-border);
+
+    border-radius: 30px;
+
+    padding: 30px;
+
+    text-align: center;
+}
+
+.gift-header h2 {
+    color: var(--hot-pink);
+    margin-bottom: 20px;
+}
+
+.typewriter {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.gift-image,
+.gift-video {
+    width: 100%;
+
+    max-width: 700px;
+
+    border-radius: 20px;
+
+    margin-top: 25px;
+}
+
+.audio-section {
+    margin-top: 30px;
+}
+
+.audio-section audio {
+    width: 100%;
+}
+
+.birthday-page {
+    text-align: center;
+
+    margin-top: 40px;
+
+    background: var(--glass);
+
+    backdrop-filter: blur(20px);
+
+    border-radius: 30px;
+
+    padding: 40px;
+}
+
+.birthday-title {
+    font-size: 3rem;
+
+    color: var(--hot-pink);
+
+    text-shadow:
+        0 0 30px var(--hot-pink);
+}
+
+.birthday-subtitle {
+    margin-top: 15px;
+}
+
+.birthday-message {
+    margin-top: 20px;
+
+    font-size: 1.1rem;
+}
+
+.birthday-image {
+    width: 100%;
+    max-width: 700px;
+
+    margin-top: 30px;
+
+    border-radius: 25px;
+}
+
+.birthday-audio {
+    margin-top: 30px;
+}
+
+.birthday-audio audio {
+    width: 100%;
+}
+
+.love-letter {
+    margin-top: 40px;
+
+    text-align: left;
+
+    line-height: 1.9;
+}
+
+.love-letter h3 {
+    color: var(--hot-pink);
+    margin-bottom: 20px;
+}
+
+.memory-button {
+    margin-top: 40px;
+
+    padding: 15px 25px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: var(--hot-pink);
+
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+.back-button {
+    margin-top: 20px;
+    padding: 12px 20px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #ff1493;
+    color: white;
+
+    cursor: pointer;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 20, 147, 0.6);
+}

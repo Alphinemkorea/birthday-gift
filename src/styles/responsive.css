@@ -1,0 +1,12 @@
+@media (max-width: 768px) {
+
+    .timer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .days-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}

@@ -1,0 +1,20 @@
+:root {
+    --bg-primary: #050505;
+    --bg-secondary: #111111;
+
+    --hot-pink: #ff1493;
+    --light-pink: #ff69b4;
+    --rose-pink: #ff85c1;
+
+    --white: #ffffff;
+    --soft-white: #f8f8f8;
+
+    --glass: rgba(255, 255, 255, 0.08);
+    --glass-border: rgba(255, 255, 255, 0.15);
+
+    --shadow-pink: rgba(255, 20, 147, 0.35);
+
+    --radius: 20px;
+
+    --transition: all 0.3s ease;
+}
